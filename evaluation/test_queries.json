@@ -1,0 +1,12 @@
+[
+    {
+        "query": "Loan Agreement",
+        "expected_answer": "A contract between a lender and borrower specifying the loan amount, repayment schedule, interest rate, and default consequences.",
+        "context_keywords": ["loan", "lender", "buyer"]
+    },
+    {
+        "query": "Lease Agreement",
+        "expected_answer": "A contract between a landlord and tenant granting the tenant the right to use property for a specified time in exchange for rent.",
+        "context_keywords": ["landlord", "tenant", "lease"]
+    }
+]

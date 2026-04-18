@@ -1,0 +1,786 @@
+2026-02-28 17:07:34,321 - INFO - System initialized. Using device: cpu
+2026-02-28 17:07:34,338 - INFO - Loading models into memory...
+2026-02-28 17:07:45,927 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-02-28 17:07:45,928 - INFO - Scanning for .txt files...
+2026-02-28 17:07:45,948 - INFO - Found 10 files with extension .txt
+2026-02-28 17:07:45,959 - INFO - Scanning for .pdf files...
+2026-02-28 17:07:46,534 - INFO - Found 16 files with extension .pdf
+2026-02-28 17:07:46,862 - INFO - Split documents into 40 chunks.
+2026-02-28 17:07:46,862 - INFO - Starting vectorization (embedding) on cpu...
+2026-02-28 17:07:59,390 - INFO - FAISS index built and ready.
+2026-03-01 15:49:31,453 - INFO - System initialized. Using device: cpu
+2026-03-01 15:51:35,642 - INFO - System initialized. Using device: cpu
+2026-03-01 15:51:35,643 - INFO - Loading models into memory...
+2026-03-01 15:51:42,877 - ERROR - Error loading models: name 'DEVICE' is not defined
+2026-03-01 15:56:58,137 - INFO - System initialized. Using device: cpu
+2026-03-01 15:56:58,137 - INFO - Loading models into memory...
+2026-03-01 15:57:13,952 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-01 16:03:06,869 - INFO - System initialized. Using device: cpu
+2026-03-01 16:03:07,306 - INFO - Loading models into memory...
+2026-03-01 16:03:24,984 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-01 16:11:11,253 - INFO - System initialized. Using device: cpu
+2026-03-01 16:11:11,704 - INFO - Loading models into memory...
+2026-03-01 16:11:24,137 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-01 16:11:24,139 - INFO - Scanning for .txt files...
+2026-03-01 16:11:24,282 - INFO - Found 10 files with extension .txt
+2026-03-01 16:11:24,296 - INFO - Scanning for .pdf files...
+2026-03-01 16:11:25,165 - INFO - Found 16 files with extension .pdf
+2026-03-01 16:11:25,431 - INFO - Split documents into 40 chunks.
+2026-03-01 16:11:25,431 - INFO - Starting vectorization (embedding) on cpu...
+2026-03-01 17:37:21,697 - INFO - Loading models into memory...
+2026-03-01 17:37:28,326 - ERROR - Error loading models: name 'self' is not defined
+2026-03-01 17:49:43,189 - INFO - Loading models into memory...
+2026-03-01 17:49:48,367 - ERROR - Error loading models: name 'self' is not defined
+2026-03-01 17:54:30,411 - INFO - Loading models into memory...
+2026-03-01 18:27:06,729 - INFO - Loading models into memory...
+2026-03-02 09:50:06,845 - INFO - Loading models into memory...
+2026-03-02 09:55:44,525 - INFO - Loading models into memory...
+2026-03-02 09:56:01,010 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-02 10:04:18,087 - INFO - Loading models into memory...
+2026-03-02 10:04:31,206 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-02 10:04:31,208 - INFO - Scanning for .txt files...
+2026-03-02 10:04:31,406 - INFO - Found 10 files with extension .txt
+2026-03-02 10:04:31,417 - INFO - Scanning for .pdf files...
+2026-03-02 10:04:33,179 - INFO - Found 16 files with extension .pdf
+2026-03-02 10:04:33,859 - INFO - Split documents into 40 chunks.
+2026-03-02 10:04:33,860 - INFO - Starting vectorization (embedding) on cpu...
+2026-03-02 10:04:50,567 - INFO - FAISS index built and ready.
+2026-03-02 10:04:50,576 - INFO - System initialized. Using device: cpu
+2026-03-02 10:06:36,619 - INFO - User query received: loan agreement
+2026-03-02 10:06:36,620 - INFO - Retrieving top 3 contexts for query: 'loan agreement'
+2026-03-02 10:06:36,790 - INFO - Retrieved 3 chunks. Min distance: 71.51997375488281
+2026-03-02 10:06:36,791 - INFO - Sending prompt to FLAN-T5...
+2026-03-02 10:06:36,794 - ERROR - Generation error: name 'gen_tok' is not defined
+2026-03-02 10:07:04,785 - INFO - User query received: lease agreement
+2026-03-02 10:07:04,786 - INFO - Retrieving top 3 contexts for query: 'lease agreement'
+2026-03-02 10:07:04,952 - INFO - Retrieved 3 chunks. Min distance: 70.12998962402344
+2026-03-02 10:07:04,953 - INFO - Sending prompt to FLAN-T5...
+2026-03-02 10:07:04,956 - ERROR - Generation error: name 'gen_tok' is not defined
+2026-03-02 10:15:57,719 - INFO - Loading models into memory...
+2026-03-02 10:16:11,927 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-02 10:16:11,932 - INFO - Scanning for .txt files...
+2026-03-02 10:16:12,032 - INFO - Found 10 files with extension .txt
+2026-03-02 10:16:12,044 - INFO - Scanning for .pdf files...
+2026-03-02 10:16:12,888 - INFO - Found 16 files with extension .pdf
+2026-03-02 10:16:13,156 - INFO - Split documents into 40 chunks.
+2026-03-02 10:16:13,156 - INFO - Starting vectorization (embedding) on cpu...
+2026-03-02 10:16:25,577 - INFO - FAISS index built and ready.
+2026-03-02 10:16:25,661 - INFO - System initialized. Using device: cpu
+2026-03-02 10:17:10,975 - INFO - User query received: Loan Agreement
+2026-03-02 10:17:10,976 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-02 10:17:11,167 - INFO - Retrieved 3 chunks. Min distance: 71.51997375488281
+2026-03-02 10:17:11,167 - INFO - Sending prompt to FLAN-T5...
+2026-03-02 10:17:11,170 - ERROR - Generation error: name 'gen_tok' is not defined
+2026-03-02 10:20:27,507 - INFO - Loading models into memory...
+2026-03-02 10:20:40,096 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-02 10:20:40,098 - INFO - Scanning for .txt files...
+2026-03-02 10:20:40,126 - INFO - Found 10 files with extension .txt
+2026-03-02 10:20:40,136 - INFO - Scanning for .pdf files...
+2026-03-02 10:20:40,832 - INFO - Found 16 files with extension .pdf
+2026-03-02 10:20:41,237 - INFO - Split documents into 40 chunks.
+2026-03-02 10:20:41,237 - INFO - Starting vectorization (embedding) on cpu...
+2026-03-02 10:20:51,406 - INFO - FAISS index built and ready.
+2026-03-02 10:20:51,431 - INFO - System initialized. Using device: cpu
+2026-03-02 10:22:28,352 - INFO - User query received: Loan Agreement
+2026-03-02 10:22:28,352 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-02 10:22:28,518 - INFO - Retrieved 3 chunks. Min distance: 71.51997375488281
+2026-03-02 10:22:28,518 - INFO - Sending prompt to FLAN-T5...
+2026-03-02 10:22:28,521 - ERROR - Generation error: name 'gen_tok' is not defined
+2026-03-02 10:29:20,162 - INFO - Loading models into memory...
+2026-03-02 10:29:33,841 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-02 10:29:33,843 - INFO - Scanning for .txt files...
+2026-03-02 10:29:33,867 - INFO - Found 10 files with extension .txt
+2026-03-02 10:29:33,876 - INFO - Scanning for .pdf files...
+2026-03-02 10:29:34,489 - INFO - Found 16 files with extension .pdf
+2026-03-02 10:29:34,767 - INFO - Split documents into 40 chunks.
+2026-03-02 10:29:34,767 - INFO - Starting vectorization (embedding) on cpu...
+2026-03-02 10:29:46,249 - INFO - FAISS index built and ready.
+2026-03-02 10:29:46,276 - INFO - System initialized. Using device: cpu
+2026-03-02 10:31:23,456 - INFO - User query received: Loan Agreement
+2026-03-02 10:31:23,458 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-02 10:31:23,583 - INFO - Retrieved 3 chunks. Min distance: 71.51997375488281
+2026-03-02 10:31:23,584 - INFO - Sending prompt to FLAN-T5...
+2026-03-02 10:31:23,585 - ERROR - Generation error: name 'gen_tok' is not defined
+2026-03-02 10:31:33,042 - INFO - User query received: Loan Agreement
+2026-03-02 10:31:33,043 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-02 10:31:33,162 - INFO - Retrieved 3 chunks. Min distance: 71.51997375488281
+2026-03-02 10:31:33,163 - INFO - Sending prompt to FLAN-T5...
+2026-03-02 10:31:33,164 - ERROR - Generation error: name 'gen_tok' is not defined
+2026-03-02 10:31:44,670 - INFO - User query received: Intrduction
+2026-03-02 10:31:44,671 - INFO - Retrieving top 3 contexts for query: 'Intrduction'
+2026-03-02 10:31:44,793 - INFO - Retrieved 3 chunks. Min distance: 130.75369262695312
+2026-03-02 10:31:44,793 - INFO - Sending prompt to FLAN-T5...
+2026-03-02 10:31:44,795 - ERROR - Generation error: name 'gen_tok' is not defined
+2026-03-02 10:37:31,283 - INFO - Loading models into memory...
+2026-03-02 10:37:43,448 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-02 10:37:43,453 - INFO - Scanning for .txt files...
+2026-03-02 10:37:43,620 - INFO - Found 10 files with extension .txt
+2026-03-02 10:37:43,633 - INFO - Scanning for .pdf files...
+2026-03-02 10:37:44,686 - INFO - Found 16 files with extension .pdf
+2026-03-02 10:37:45,095 - INFO - Split documents into 40 chunks.
+2026-03-02 10:37:45,095 - INFO - Starting vectorization (embedding) on cpu...
+2026-03-02 10:37:54,708 - INFO - FAISS index built and ready.
+2026-03-02 10:37:54,728 - INFO - System initialized. Using device: cpu
+2026-03-02 10:39:01,389 - INFO - User query received: Loan Agreement
+2026-03-02 10:39:01,398 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-02 10:39:01,619 - INFO - Retrieved 3 chunks. Min distance: 71.51997375488281
+2026-03-02 10:39:01,619 - INFO - Sending prompt to FLAN-T5...
+2026-03-02 10:39:14,798 - INFO - Response generated successfully.
+2026-03-02 10:39:35,924 - INFO - User query received: Introduction
+2026-03-02 10:39:35,925 - INFO - Retrieving top 3 contexts for query: 'Introduction'
+2026-03-02 10:39:36,168 - INFO - Retrieved 3 chunks. Min distance: 117.11433410644531
+2026-03-02 10:39:36,170 - INFO - Sending prompt to FLAN-T5...
+2026-03-02 10:39:46,053 - INFO - Response generated successfully.
+2026-03-02 10:41:44,168 - INFO - User query received: Caregiver
+2026-03-02 10:41:44,169 - INFO - Retrieving top 3 contexts for query: 'Caregiver'
+2026-03-02 10:41:46,581 - INFO - Retrieved 3 chunks. Min distance: 95.38504028320312
+2026-03-02 10:41:46,582 - INFO - Sending prompt to FLAN-T5...
+2026-03-02 10:41:48,179 - INFO - Response generated successfully.
+2026-03-02 10:52:06,236 - INFO - Loading models into memory...
+2026-03-02 10:52:18,445 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-02 10:52:18,446 - INFO - Scanning for .txt files...
+2026-03-02 10:52:18,695 - INFO - Found 10 files with extension .txt
+2026-03-02 10:52:18,706 - INFO - Scanning for .pdf files...
+2026-03-02 10:52:19,446 - INFO - Found 16 files with extension .pdf
+2026-03-02 10:52:19,734 - INFO - Split documents into 40 chunks.
+2026-03-02 10:52:19,734 - INFO - Starting vectorization (embedding) on cpu...
+2026-03-02 10:52:31,359 - INFO - FAISS index built and ready.
+2026-03-02 10:52:31,389 - INFO - System initialized. Using device: cpu
+2026-03-02 10:52:59,854 - INFO - User query received: Loan Agreement
+2026-03-02 10:52:59,854 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-02 10:52:59,992 - INFO - Retrieved 3 chunks. Min distance: 71.51997375488281
+2026-03-02 10:52:59,992 - INFO - Sending prompt to FLAN-T5...
+2026-03-02 10:53:11,480 - INFO - Response generated successfully.
+2026-03-02 13:15:32,468 - INFO - Loading models into memory...
+2026-03-02 13:15:32,469 - ERROR - Error loading models: name 'self' is not defined
+2026-03-02 13:37:04,535 - INFO - Loading models into memory...
+2026-03-02 13:37:19,601 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-02 13:37:19,606 - INFO - Scanning for .txt files...
+2026-03-02 13:37:19,755 - INFO - Found 10 files with extension .txt
+2026-03-02 13:37:19,769 - INFO - Scanning for .pdf files...
+2026-03-02 13:37:21,578 - INFO - Found 16 files with extension .pdf
+2026-03-02 13:37:21,934 - INFO - Split documents into 40 chunks.
+2026-03-02 13:37:21,935 - INFO - Starting vectorization (embedding) on cpu...
+2026-03-02 13:37:36,523 - INFO - FAISS index built and ready.
+2026-03-02 13:37:36,618 - INFO - System initialized. Using device: cpu
+2026-03-02 13:37:56,874 - INFO - User query received: Loan Agreement
+2026-03-02 13:37:56,876 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-02 13:37:59,287 - INFO - Retrieved 3 chunks. Min distance: 71.51997375488281
+2026-03-02 13:37:59,291 - INFO - Sending prompt to FLAN-T5...
+2026-03-02 13:38:11,872 - INFO - Response generated successfully.
+2026-03-02 13:38:24,577 - INFO - User query received: Introduction
+2026-03-02 13:38:24,578 - INFO - Retrieving top 3 contexts for query: 'Introduction'
+2026-03-02 13:38:25,839 - INFO - Retrieved 3 chunks. Min distance: 117.11433410644531
+2026-03-02 13:38:25,840 - INFO - Sending prompt to FLAN-T5...
+2026-03-02 13:38:36,845 - INFO - Response generated successfully.
+2026-03-02 13:39:16,140 - INFO - User query received: Caregiver scenario
+2026-03-02 13:39:16,141 - INFO - Retrieving top 3 contexts for query: 'Caregiver scenario'
+2026-03-02 13:39:16,532 - INFO - Retrieved 3 chunks. Min distance: 93.5406494140625
+2026-03-02 13:39:16,533 - INFO - Sending prompt to FLAN-T5...
+2026-03-02 13:39:27,108 - INFO - Response generated successfully.
+2026-03-02 14:00:10,361 - INFO - Loading models into memory...
+2026-03-02 14:00:22,353 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-02 14:00:22,356 - INFO - Scanning for .txt files...
+2026-03-02 14:00:22,380 - INFO - Found 10 files with extension .txt
+2026-03-02 14:00:22,394 - INFO - Scanning for .pdf files...
+2026-03-02 14:00:22,894 - INFO - Found 16 files with extension .pdf
+2026-03-02 14:00:23,178 - INFO - Split documents into 40 chunks.
+2026-03-02 14:00:23,178 - INFO - Starting vectorization (embedding) on cpu...
+2026-03-02 14:00:33,318 - INFO - FAISS index built and ready.
+2026-03-02 14:00:33,329 - INFO - System initialized. Using device: cpu
+2026-03-02 14:02:01,357 - INFO - User query received: Loan Agreement
+2026-03-02 14:02:01,358 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-02 14:02:01,480 - INFO - Retrieved 3 chunks. Min distance: 71.51997375488281
+2026-03-02 14:02:01,481 - INFO - Sending prompt to FLAN-T5...
+2026-03-02 14:02:14,954 - INFO - Response generated successfully.
+2026-03-02 14:52:07,271 - INFO - Loading models into memory...
+2026-03-02 14:52:22,482 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-02 14:52:22,485 - INFO - Scanning for .txt files...
+2026-03-02 14:52:22,577 - INFO - Found 10 files with extension .txt
+2026-03-02 14:52:22,587 - INFO - Scanning for .pdf files...
+2026-03-02 14:52:24,017 - INFO - Found 16 files with extension .pdf
+2026-03-02 14:52:24,445 - INFO - Split documents into 40 chunks.
+2026-03-02 15:56:48,732 - INFO - Loading models into memory...
+2026-03-02 15:57:04,570 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-02 15:57:04,574 - INFO - Scanning for .txt files...
+2026-03-02 15:57:04,793 - INFO - Found 10 files with extension .txt
+2026-03-02 15:57:04,807 - INFO - Scanning for .pdf files...
+2026-03-02 15:57:06,968 - INFO - Found 16 files with extension .pdf
+2026-03-02 15:57:07,360 - INFO - Split documents into 40 chunks.
+2026-03-02 16:03:38,491 - INFO - Loading models into memory...
+2026-03-02 16:03:52,082 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-02 16:03:52,084 - INFO - Scanning for .txt files...
+2026-03-02 16:03:52,168 - INFO - Found 10 files with extension .txt
+2026-03-02 16:03:52,178 - INFO - Scanning for .pdf files...
+2026-03-02 16:03:52,954 - INFO - Found 16 files with extension .pdf
+2026-03-02 16:03:53,302 - INFO - Split documents into 40 chunks.
+2026-03-02 16:06:56,940 - INFO - Loading models into memory...
+2026-03-02 16:07:09,036 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-02 16:07:09,037 - INFO - Scanning for .txt files...
+2026-03-02 16:07:09,088 - INFO - Found 10 files with extension .txt
+2026-03-02 16:07:09,097 - INFO - Scanning for .pdf files...
+2026-03-02 16:07:09,738 - INFO - Found 16 files with extension .pdf
+2026-03-02 16:07:10,138 - INFO - Split documents into 40 chunks.
+2026-03-02 16:09:35,160 - INFO - Loading models into memory...
+2026-03-02 16:09:50,364 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-02 16:09:50,365 - INFO - Scanning for .txt files...
+2026-03-02 16:09:50,400 - INFO - Found 10 files with extension .txt
+2026-03-02 16:09:50,409 - INFO - Scanning for .pdf files...
+2026-03-02 16:09:51,230 - INFO - Found 16 files with extension .pdf
+2026-03-02 16:09:51,631 - INFO - Split documents into 40 chunks.
+2026-03-02 16:09:51,670 - INFO - Starting vectorization (embedding) on cpu...
+2026-03-02 16:10:03,834 - INFO - FAISS index built and ready.
+2026-03-02 16:10:03,846 - INFO - System initialized. Using device: cpu
+2026-03-02 16:10:23,040 - INFO - User query received: Loan Agreement
+2026-03-02 16:10:23,041 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-02 16:10:23,187 - INFO - Retrieved 3 chunks. Min distance: 71.51997375488281
+2026-03-02 16:10:23,187 - INFO - Sending prompt to FLAN-T5...
+2026-03-02 16:10:34,551 - INFO - Response generated successfully.
+2026-03-04 17:50:46,405 - INFO - Loading models into memory...
+2026-03-04 17:51:03,698 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-04 18:03:33,623 - INFO - Loading models into memory...
+2026-03-04 18:03:49,924 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-04 18:08:50,784 - INFO - Loading models into memory...
+2026-03-04 18:09:07,204 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-04 18:19:21,066 - INFO - Loading models into memory...
+2026-03-04 18:19:33,876 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-04 18:19:33,901 - INFO - Starting vectorization of 40 chunks...
+2026-03-04 18:19:49,255 - INFO - Vector store saved at ./embeddings/vector_store/chromadb\index.faiss
+2026-03-04 18:19:49,256 - INFO - FAISS index built and ready.
+2026-03-04 18:19:49,273 - INFO - System initialized. Using device: cpu
+2026-03-04 18:20:35,247 - INFO - User query received: Loan Agreement
+2026-03-04 18:20:35,248 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-04 18:20:35,694 - INFO - Retrieved 3 chunks. Min distance: 71.51998138427734
+2026-03-04 18:20:35,695 - INFO - Sending prompt to FLAN-T5...
+2026-03-04 18:20:52,220 - INFO - Response generated successfully.
+2026-03-04 18:21:22,394 - INFO - User query received: Caregiver
+2026-03-04 18:21:22,397 - INFO - Retrieving top 3 contexts for query: 'Caregiver'
+2026-03-04 18:21:22,676 - INFO - Retrieved 3 chunks. Min distance: 95.38504791259766
+2026-03-04 18:21:22,677 - INFO - Sending prompt to FLAN-T5...
+2026-03-04 18:21:28,677 - INFO - Response generated successfully.
+2026-03-04 18:33:27,117 - INFO - Loading models into memory...
+2026-03-04 18:33:41,035 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-04 18:33:41,043 - INFO - Loading existing vector store...
+2026-03-04 18:33:41,143 - INFO - FAISS index built and ready.
+2026-03-04 18:33:41,170 - INFO - System initialized. Using device: cpu
+2026-03-04 18:33:53,606 - INFO - User query received: Loan Agreement
+2026-03-04 18:33:53,606 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-04 18:33:53,948 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-04 18:33:53,948 - INFO - Sending prompt to FLAN-T5...
+2026-03-04 18:34:11,591 - INFO - Response generated successfully.
+2026-03-04 18:35:57,930 - INFO - User query received: Lease Agreement
+2026-03-04 18:35:57,932 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-04 18:36:00,751 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-04 18:36:00,752 - INFO - Sending prompt to FLAN-T5...
+2026-03-04 18:36:03,688 - INFO - Response generated successfully.
+2026-03-04 18:47:45,344 - INFO - Loading models into memory...
+2026-03-04 18:48:00,944 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-04 18:48:00,960 - INFO - Loading existing vector store...
+2026-03-04 18:48:00,983 - INFO - FAISS index built and ready.
+2026-03-04 18:48:01,017 - INFO - System initialized. Using device: cpu
+2026-03-04 19:08:17,398 - INFO - User query received: Loan Agreement
+2026-03-04 19:08:17,400 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-04 19:08:19,833 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-04 19:08:31,600 - INFO - Response generated successfully.
+2026-03-04 19:12:04,822 - INFO - Loading models into memory...
+2026-03-04 19:12:18,562 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-04 19:12:18,585 - INFO - Loading existing vector store...
+2026-03-04 19:12:18,674 - INFO - FAISS index built and ready.
+2026-03-04 19:12:18,737 - INFO - System initialized. Using device: cpu
+2026-03-04 19:13:08,549 - INFO - User query received: Lease Agreement
+2026-03-04 19:13:08,550 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-04 19:13:08,864 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-04 19:47:02,686 - INFO - Loading models into memory...
+2026-03-04 19:47:21,531 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-04 19:47:21,548 - INFO - Loading existing vector store...
+2026-03-04 19:47:21,569 - INFO - FAISS index built and ready.
+2026-03-04 19:47:21,597 - INFO - System initialized. Using device: cpu
+2026-03-04 19:47:33,905 - INFO - User query received: Loan Agreement
+2026-03-04 19:47:33,905 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-04 19:47:34,395 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-04 19:48:02,660 - INFO - User query received: Lease Agreement
+2026-03-04 19:48:02,666 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-04 19:48:03,134 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-05 10:17:38,769 - INFO - Loading models into memory...
+2026-03-05 10:17:55,479 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-05 10:17:55,505 - INFO - Loading existing vector store...
+2026-03-05 10:17:55,543 - INFO - FAISS index built and ready.
+2026-03-05 10:17:55,588 - INFO - System initialized. Using device: cpu
+2026-03-05 10:18:14,487 - INFO - User query received: Loan Agreement
+2026-03-05 10:18:14,489 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-05 10:18:15,027 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-05 10:22:07,241 - INFO - Loading models into memory...
+2026-03-05 10:22:20,893 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-05 10:22:20,902 - INFO - Loading existing vector store...
+2026-03-05 10:22:20,924 - INFO - FAISS index built and ready.
+2026-03-05 10:22:20,952 - INFO - System initialized. Using device: cpu
+2026-03-05 10:22:45,291 - INFO - Retrieving top 3 contexts for query: 'What is the monthly rent amount?'
+2026-03-05 10:22:45,588 - INFO - Retrieved 3 chunks for query: 'What is the monthly rent amount?'
+2026-03-05 10:22:45,588 - INFO - Retrieving top 3 contexts for query: 'What is the monthly rent amount?'
+2026-03-05 10:22:45,712 - INFO - Retrieved 3 chunks for query: 'What is the monthly rent amount?'
+2026-03-05 10:22:46,410 - INFO - Retrieving top 3 contexts for query: 'What is the monthly rent amount?'
+2026-03-05 10:22:46,567 - INFO - Retrieved 3 chunks for query: 'What is the monthly rent amount?'
+2026-03-05 10:22:46,568 - INFO - Retrieving top 3 contexts for query: 'What is the monthly rent amount?'
+2026-03-05 10:22:46,711 - INFO - Retrieved 3 chunks for query: 'What is the monthly rent amount?'
+2026-03-05 10:22:57,228 - INFO - Retrieving top 3 contexts for query: 'Is there a pet deposit?'
+2026-03-05 10:22:57,362 - INFO - Retrieving top 3 contexts for query: 'Is there a pet deposit?'
+2026-03-05 10:22:57,506 - INFO - Retrieved 3 chunks for query: 'Is there a pet deposit?'
+2026-03-05 10:22:57,507 - INFO - Retrieving top 3 contexts for query: 'Is there a pet deposit?'
+2026-03-05 10:22:57,524 - INFO - Retrieved 3 chunks for query: 'Is there a pet deposit?'
+2026-03-05 10:22:57,524 - INFO - Retrieving top 3 contexts for query: 'Is there a pet deposit?'
+2026-03-05 10:22:57,671 - INFO - Retrieved 3 chunks for query: 'Is there a pet deposit?'
+2026-03-05 10:22:57,682 - INFO - Retrieved 3 chunks for query: 'Is there a pet deposit?'
+2026-03-05 10:22:59,638 - INFO - Test Complete. Avg Accuracy: 0.0
+2026-03-05 10:23:02,278 - INFO - Test Complete. Avg Accuracy: 0.0
+2026-03-05 10:23:14,286 - INFO - User query received: Loan Agreement
+2026-03-05 10:23:14,286 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-05 10:23:14,418 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-05 10:23:21,999 - INFO - Retrieving top 3 contexts for query: 'What is the monthly rent amount?'
+2026-03-05 10:23:22,103 - INFO - Retrieved 3 chunks for query: 'What is the monthly rent amount?'
+2026-03-05 10:23:22,103 - INFO - Retrieving top 3 contexts for query: 'What is the monthly rent amount?'
+2026-03-05 10:23:22,196 - INFO - Retrieved 3 chunks for query: 'What is the monthly rent amount?'
+2026-03-05 10:23:23,120 - INFO - Retrieving top 3 contexts for query: 'Is there a pet deposit?'
+2026-03-05 10:23:23,211 - INFO - Retrieved 3 chunks for query: 'Is there a pet deposit?'
+2026-03-05 10:23:23,211 - INFO - Retrieving top 3 contexts for query: 'Is there a pet deposit?'
+2026-03-05 10:23:23,300 - INFO - Retrieved 3 chunks for query: 'Is there a pet deposit?'
+2026-03-05 10:23:24,185 - INFO - Test Complete. Avg Accuracy: 0.0
+2026-03-05 10:24:21,516 - INFO - User query received: Lease Agreement
+2026-03-05 10:24:21,519 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-05 10:24:21,733 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-05 10:27:37,678 - INFO - Loading models into memory...
+2026-03-05 10:27:52,622 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-05 10:27:52,636 - INFO - Loading existing vector store...
+2026-03-05 10:27:52,654 - INFO - FAISS index built and ready.
+2026-03-05 10:27:52,686 - INFO - System initialized. Using device: cpu
+2026-03-05 10:28:14,186 - INFO - User query received: Loan Agreement
+2026-03-05 10:28:14,187 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-05 10:28:14,514 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-05 10:29:18,222 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-05 10:29:18,539 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-05 10:29:18,539 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-05 10:29:18,632 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-05 10:29:24,387 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-05 10:29:24,487 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-05 10:29:24,488 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-05 10:29:24,572 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-05 10:29:27,766 - INFO - Test Complete. Avg Accuracy: 0.5
+2026-03-05 17:11:28,752 - INFO - Loading models into memory...
+2026-03-05 17:11:52,465 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-05 17:11:52,589 - INFO - Loading existing vector store...
+2026-03-05 17:11:52,650 - INFO - FAISS index built and ready.
+2026-03-05 17:11:52,687 - INFO - System initialized. Using device: cpu
+2026-03-05 17:14:23,498 - INFO - User query received: Loan Agreement
+2026-03-05 17:14:23,499 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-05 17:14:24,318 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-05 17:14:24,348 - ERROR - Generation error: invalid syntax. Perhaps you forgot a comma? (llm_client.py, line 22)
+2026-03-05 17:15:54,002 - INFO - Loading models into memory...
+2026-03-05 17:16:09,802 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-05 17:16:09,817 - INFO - Loading existing vector store...
+2026-03-05 17:16:09,843 - INFO - FAISS index built and ready.
+2026-03-05 17:16:09,872 - INFO - System initialized. Using device: cpu
+2026-03-05 17:16:54,250 - INFO - User query received: Loan Agreement
+2026-03-05 17:16:54,250 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-05 17:16:54,684 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-05 17:16:54,719 - ERROR - Generation error: 'LLMClient' object has no attribute 'cfg'
+2026-03-05 17:26:23,286 - INFO - Loading models into memory...
+2026-03-05 17:26:39,722 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-05 17:26:39,731 - INFO - Loading existing vector store...
+2026-03-05 17:26:39,755 - INFO - FAISS index built and ready.
+2026-03-05 17:26:39,791 - INFO - System initialized. Using device: cpu
+2026-03-05 17:28:22,968 - INFO - User query received: Loan Agreement
+2026-03-05 17:28:22,969 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-05 17:28:23,301 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-05 17:28:23,335 - ERROR - Generation error: name 'tokens_to_gen' is not defined
+2026-03-05 17:29:58,495 - INFO - Loading models into memory...
+2026-03-05 17:30:14,171 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-05 17:30:14,179 - INFO - Loading existing vector store...
+2026-03-05 17:30:14,194 - INFO - FAISS index built and ready.
+2026-03-05 17:30:14,203 - INFO - System initialized. Using device: cpu
+2026-03-05 17:31:44,451 - INFO - User query received: Loan Agreement
+2026-03-05 17:31:44,451 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-05 17:31:44,685 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-05 17:32:36,782 - INFO - User query received: Lease Agreement
+2026-03-05 17:32:36,783 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-05 17:32:37,152 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-05 17:43:16,484 - INFO - Loading models into memory...
+2026-03-05 17:43:31,959 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-05 17:43:31,967 - INFO - Loading existing vector store...
+2026-03-05 17:43:31,984 - INFO - FAISS index built and ready.
+2026-03-05 17:43:32,010 - INFO - System initialized. Using device: cpu
+2026-03-05 17:45:24,072 - INFO - User query received: Loan Agreement
+2026-03-05 17:45:24,072 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-05 17:45:24,353 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-05 17:45:50,494 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-05 17:45:50,835 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-05 17:45:50,836 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-05 17:45:50,942 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-05 17:45:53,583 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-05 17:45:53,661 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-05 17:45:53,662 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-05 17:45:53,748 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-05 17:45:56,651 - INFO - Test Complete. Avg Accuracy: 0.5
+2026-03-06 10:47:44,151 - INFO - Loading models into memory...
+2026-03-06 10:48:04,370 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-06 10:48:04,392 - INFO - Loading existing vector store...
+2026-03-06 10:48:04,478 - INFO - FAISS index built and ready.
+2026-03-06 10:48:04,503 - INFO - System initialized. Using device: cpu
+2026-03-06 10:49:12,755 - INFO - User query received: Loan Agreement
+2026-03-06 10:49:12,757 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-06 10:49:15,241 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-06 10:49:50,072 - INFO - User query received: Lease Agreement
+2026-03-06 10:49:50,076 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-06 10:49:52,309 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-06 11:08:12,184 - INFO - Loading models into memory...
+2026-03-06 11:08:27,823 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-06 11:08:27,843 - INFO - Loading existing vector store...
+2026-03-06 11:08:27,866 - INFO - FAISS index built and ready.
+2026-03-06 11:08:27,893 - INFO - System initialized. Using device: cpu
+2026-03-06 11:08:46,497 - INFO - User query received: Lease Agreement
+2026-03-06 11:08:46,502 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-06 11:08:46,878 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-06 11:09:12,563 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-06 11:09:12,751 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-06 11:09:12,751 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-06 11:09:12,864 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-06 11:09:17,711 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-06 11:09:17,959 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-06 11:09:17,960 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-06 11:09:18,090 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-06 11:09:21,822 - INFO - Test Complete. Avg Accuracy: 0.5
+2026-03-06 11:13:43,362 - INFO - Loading models into memory...
+2026-03-06 11:14:02,016 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-06 11:14:02,030 - INFO - Loading existing vector store...
+2026-03-06 11:14:02,057 - INFO - FAISS index built and ready.
+2026-03-06 11:14:02,086 - INFO - System initialized. Using device: cpu
+2026-03-06 11:14:21,339 - INFO - User query received: Lease Agreement
+2026-03-06 11:14:21,340 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-06 11:14:21,829 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-06 11:14:53,679 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-06 11:14:58,099 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-06 11:14:58,100 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-06 11:14:58,265 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-06 11:15:02,226 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-06 11:15:02,336 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-06 11:15:02,337 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-06 11:15:02,436 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-06 11:15:05,415 - INFO - Test Complete. Avg Accuracy: 1.0
+2026-03-23 21:20:48,442 - INFO - Loading models into memory...
+2026-03-23 21:21:18,525 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-23 21:21:18,680 - INFO - Loading existing vector store...
+2026-03-23 21:21:18,762 - INFO - FAISS index built and ready.
+2026-03-23 21:21:18,811 - INFO - System initialized. Using device: cpu
+2026-03-23 21:21:31,703 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-23 21:25:37,929 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-23 21:25:42,207 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-23 21:25:42,209 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-23 21:25:42,289 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-23 21:25:56,871 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-23 21:25:57,456 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-23 21:25:57,457 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-23 21:25:57,551 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-23 21:26:06,254 - INFO - Test Complete. Avg Accuracy: 1.0
+2026-03-23 21:26:25,667 - INFO - User query received: what is lease agreement
+2026-03-23 21:26:25,668 - INFO - Retrieving top 3 contexts for query: 'what is lease agreement'
+2026-03-23 21:26:26,375 - INFO - Retrieved 3 chunks for query: 'what is lease agreement'
+2026-03-23 21:30:36,179 - INFO - User query received: what is loan agreement
+2026-03-23 21:30:36,186 - INFO - Retrieving top 3 contexts for query: 'what is loan agreement'
+2026-03-23 21:30:40,177 - INFO - Retrieved 3 chunks for query: 'what is loan agreement'
+2026-03-23 21:31:34,467 - INFO - User query received: what is caregiver
+2026-03-23 21:31:34,469 - INFO - Retrieving top 3 contexts for query: 'what is caregiver'
+2026-03-23 21:31:38,001 - INFO - Retrieved 3 chunks for query: 'what is caregiver'
+2026-03-23 21:32:10,245 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-23 21:32:12,594 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-23 21:32:12,596 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-23 21:32:12,706 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-23 21:32:15,377 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-23 21:32:15,484 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-23 21:32:15,485 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-23 21:32:15,574 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-23 21:32:18,656 - INFO - Test Complete. Avg Accuracy: 0.0
+2026-03-23 21:32:52,861 - INFO - User query received: What is Loan Agreement?
+2026-03-23 21:32:52,863 - INFO - Retrieving top 3 contexts for query: 'What is Loan Agreement?'
+2026-03-23 21:32:53,048 - INFO - Retrieved 3 chunks for query: 'What is Loan Agreement?'
+2026-03-23 21:33:03,317 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-23 21:33:03,568 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-23 21:33:03,570 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-23 21:33:03,768 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-23 21:33:07,201 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-23 21:33:07,306 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-23 21:33:07,307 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-23 21:33:07,405 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-23 21:33:11,132 - INFO - Test Complete. Avg Accuracy: 0.5
+2026-03-23 21:39:35,762 - INFO - Loading models into memory...
+2026-03-23 21:39:55,521 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-23 21:39:55,533 - INFO - Loading existing vector store...
+2026-03-23 21:39:55,561 - INFO - FAISS index built and ready.
+2026-03-23 21:39:55,591 - INFO - System initialized. Using device: cpu
+2026-03-23 21:40:07,972 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-23 21:40:43,160 - INFO - User query received: what is caregiver?
+2026-03-23 21:40:43,160 - INFO - Retrieving top 3 contexts for query: 'what is caregiver?'
+2026-03-23 21:40:43,544 - INFO - Retrieved 3 chunks for query: 'what is caregiver?'
+2026-03-23 21:42:03,002 - INFO - User query received: Caregiver current scenario
+2026-03-23 21:42:03,006 - INFO - Retrieving top 3 contexts for query: 'Caregiver current scenario'
+2026-03-23 21:42:07,099 - INFO - Retrieved 3 chunks for query: 'Caregiver current scenario'
+2026-03-23 21:45:44,684 - INFO - Loading models into memory...
+2026-03-23 21:46:06,806 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-23 21:46:06,818 - INFO - Loading existing vector store...
+2026-03-23 21:46:06,855 - INFO - FAISS index built and ready.
+2026-03-23 21:46:06,902 - INFO - System initialized. Using device: cpu
+2026-03-23 21:46:13,711 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-23 21:46:23,054 - INFO - User query received: Caregiver current scenario
+2026-03-23 21:46:23,055 - INFO - Retrieving top 3 contexts for query: 'Caregiver current scenario'
+2026-03-23 21:46:23,507 - INFO - Retrieved 3 chunks for query: 'Caregiver current scenario'
+2026-03-23 21:47:16,812 - INFO - User query received: what is Caregiver current scenario
+2026-03-23 21:47:16,819 - INFO - Retrieving top 3 contexts for query: 'what is Caregiver current scenario'
+2026-03-23 21:47:19,081 - INFO - Retrieved 3 chunks for query: 'what is Caregiver current scenario'
+2026-03-23 21:47:52,004 - INFO - User query received: introduction
+2026-03-23 21:47:52,008 - INFO - Retrieving top 3 contexts for query: 'introduction'
+2026-03-23 21:47:54,839 - INFO - Retrieved 3 chunks for query: 'introduction'
+2026-03-23 21:48:18,557 - INFO - User query received: what is loan agreement?
+2026-03-23 21:48:18,557 - INFO - Retrieving top 3 contexts for query: 'what is loan agreement?'
+2026-03-23 21:48:20,023 - INFO - Retrieved 3 chunks for query: 'what is loan agreement?'
+2026-03-30 10:20:13,035 - INFO - Loading models into memory...
+2026-03-30 10:20:29,940 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-30 10:20:30,018 - INFO - Loading existing vector store...
+2026-03-30 10:20:30,070 - INFO - FAISS index built and ready.
+2026-03-30 10:20:30,100 - INFO - System initialized. Using device: cpu
+2026-03-30 10:20:33,606 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 10:21:02,481 - INFO - User query received: what is Cheetah?
+2026-03-30 10:21:02,482 - INFO - Retrieving top 3 contexts for query: 'what is Cheetah?'
+2026-03-30 10:21:02,907 - INFO - Retrieved 3 chunks for query: 'what is Cheetah?'
+2026-03-30 10:22:47,465 - INFO - User query received: What is Dolphin?
+2026-03-30 10:22:47,467 - INFO - Retrieving top 3 contexts for query: 'What is Dolphin?'
+2026-03-30 10:22:49,487 - INFO - Retrieved 3 chunks for query: 'What is Dolphin?'
+2026-03-30 10:40:57,865 - INFO - Loading models into memory...
+2026-03-30 10:41:13,236 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-30 10:41:13,245 - INFO - Loading existing vector store...
+2026-03-30 10:41:13,277 - INFO - FAISS index built and ready.
+2026-03-30 10:41:13,310 - INFO - System initialized. Using device: cpu
+2026-03-30 10:41:16,647 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 10:41:44,644 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-30 10:41:45,214 - INFO - Loaded 1 chunks from file1.txt
+2026-03-30 10:41:45,265 - INFO - Loaded 1 chunks from file10.txt
+2026-03-30 10:41:45,296 - INFO - Loaded 1 chunks from file2.txt
+2026-03-30 10:41:45,319 - INFO - Loaded 1 chunks from file3.txt
+2026-03-30 10:41:45,343 - INFO - Loaded 1 chunks from file4.txt
+2026-03-30 10:41:45,361 - INFO - Loaded 1 chunks from file5.txt
+2026-03-30 10:41:45,381 - INFO - Loaded 1 chunks from file6.txt
+2026-03-30 10:41:45,400 - INFO - Loaded 1 chunks from file7.txt
+2026-03-30 10:41:45,417 - INFO - Loaded 1 chunks from file8.txt
+2026-03-30 10:41:45,443 - INFO - Loaded 1 chunks from file9.txt
+2026-03-30 10:41:45,466 - INFO - Loaded 1 chunks from Mammals.docx
+2026-03-30 10:41:46,118 - INFO - Loaded 1 chunks from Rivers.pdf
+2026-03-30 10:41:46,125 - INFO - Loading existing vector store...
+2026-03-30 10:41:46,127 - INFO - FAISS index built and ready.
+2026-03-30 10:42:02,289 - INFO - Retrieving top 3 contexts for query: 'what is octopus?'
+2026-03-30 10:42:02,591 - INFO - Retrieved 3 chunks for query: 'what is octopus?'
+2026-03-30 10:42:49,983 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-30 10:42:52,980 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-30 10:42:52,981 - INFO - Retrieving top 3 contexts for query: 'Loan Agreement'
+2026-03-30 10:42:53,073 - INFO - Retrieved 3 chunks for query: 'Loan Agreement'
+2026-03-30 10:43:07,930 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-30 10:43:08,042 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-30 10:43:08,043 - INFO - Retrieving top 3 contexts for query: 'Lease Agreement'
+2026-03-30 10:43:08,136 - INFO - Retrieved 3 chunks for query: 'Lease Agreement'
+2026-03-30 10:43:11,296 - INFO - Test Complete. Avg Accuracy: 0.5
+2026-03-30 10:43:35,818 - INFO - Retrieving top 3 contexts for query: 'what is loan agreement'
+2026-03-30 10:43:36,219 - INFO - Retrieved 3 chunks for query: 'what is loan agreement'
+2026-03-30 10:44:07,294 - INFO - Retrieving top 3 contexts for query: 'what is lean agreement'
+2026-03-30 10:44:08,573 - INFO - Retrieved 3 chunks for query: 'what is lean agreement'
+2026-03-30 11:33:35,720 - INFO - Loading models into memory...
+2026-03-30 11:33:59,194 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-30 11:33:59,245 - INFO - Loading existing vector store...
+2026-03-30 11:33:59,291 - INFO - FAISS index built and ready.
+2026-03-30 11:33:59,331 - INFO - System initialized. Using device: cpu
+2026-03-30 11:34:04,488 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 11:34:50,367 - INFO - Retrieving top 3 contexts for query: 'what is octupus'
+2026-03-30 11:35:27,722 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-30 11:35:27,821 - INFO - Loaded 1 chunks from file1.txt
+2026-03-30 11:35:27,829 - INFO - Loaded 1 chunks from file10.txt
+2026-03-30 11:35:27,836 - INFO - Loaded 1 chunks from file2.txt
+2026-03-30 11:35:27,840 - INFO - Loaded 1 chunks from file3.txt
+2026-03-30 11:35:27,846 - INFO - Loaded 1 chunks from file4.txt
+2026-03-30 11:35:27,850 - INFO - Loaded 1 chunks from file5.txt
+2026-03-30 11:35:27,854 - INFO - Loaded 1 chunks from file6.txt
+2026-03-30 11:35:27,859 - INFO - Loaded 1 chunks from file7.txt
+2026-03-30 11:35:27,862 - INFO - Loaded 1 chunks from file8.txt
+2026-03-30 11:35:27,863 - INFO - Loaded 1 chunks from file9.txt
+2026-03-30 11:35:28,593 - INFO - Loaded 2 chunks from Mammals.docx
+2026-03-30 11:35:32,460 - INFO - Loaded 1 chunks from Rivers.pdf
+2026-03-30 11:35:32,468 - INFO - Loading existing vector store...
+2026-03-30 11:35:32,502 - INFO - FAISS index built and ready.
+2026-03-30 11:35:45,280 - INFO - Retrieving top 3 contexts for query: 'what is dolphin'
+2026-03-30 11:36:19,692 - INFO - Retrieving top 3 contexts for query: 'what is octopus'
+2026-03-30 11:36:34,739 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-30 11:36:34,758 - INFO - Loaded 1 chunks from file1.txt
+2026-03-30 11:36:34,760 - INFO - Loaded 1 chunks from file10.txt
+2026-03-30 11:36:34,764 - INFO - Loaded 1 chunks from file2.txt
+2026-03-30 11:36:34,767 - INFO - Loaded 1 chunks from file3.txt
+2026-03-30 11:36:34,775 - INFO - Loaded 1 chunks from file4.txt
+2026-03-30 11:36:34,777 - INFO - Loaded 1 chunks from file5.txt
+2026-03-30 11:36:34,780 - INFO - Loaded 1 chunks from file6.txt
+2026-03-30 11:36:34,786 - INFO - Loaded 1 chunks from file7.txt
+2026-03-30 11:36:34,793 - INFO - Loaded 1 chunks from file8.txt
+2026-03-30 11:36:34,795 - INFO - Loaded 1 chunks from file9.txt
+2026-03-30 11:36:34,845 - INFO - Loaded 2 chunks from Mammals.docx
+2026-03-30 11:36:34,971 - INFO - Loaded 1 chunks from Rivers.pdf
+2026-03-30 11:36:34,995 - INFO - Loading existing vector store...
+2026-03-30 11:36:35,029 - INFO - FAISS index built and ready.
+2026-03-30 11:36:47,222 - INFO - Retrieving top 3 contexts for query: 'what is octupus'
+2026-03-30 12:19:53,755 - INFO - Loading models into memory...
+2026-03-30 12:20:11,498 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-30 12:20:11,586 - INFO - Loading existing vector store...
+2026-03-30 12:20:11,679 - INFO - FAISS index built and ready.
+2026-03-30 12:20:11,709 - INFO - System initialized. Using device: cpu
+2026-03-30 12:20:24,583 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 12:21:11,161 - INFO - Retrieving top 3 contexts for query: 'Birds?'
+2026-03-30 12:21:11,612 - ERROR - Generation error: list index out of range
+2026-03-30 12:21:37,122 - INFO - Retrieving top 3 contexts for query: 'loan agreement'
+2026-03-30 12:21:37,639 - ERROR - Generation error: name 'torch' is not defined
+2026-03-30 12:28:59,036 - INFO - Loading models into memory...
+2026-03-30 12:29:16,890 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-30 12:29:16,900 - INFO - Loading existing vector store...
+2026-03-30 12:29:16,938 - INFO - FAISS index built and ready.
+2026-03-30 12:29:16,970 - INFO - System initialized. Using device: cpu
+2026-03-30 12:29:20,751 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 12:30:08,498 - INFO - Retrieving top 3 contexts for query: 'what is loan agreement?'
+2026-03-30 12:30:44,205 - INFO - Retrieving top 3 contexts for query: 'what is blue whale>'
+2026-03-30 12:31:11,131 - INFO - Retrieving top 3 contexts for query: 'what is mammals?'
+2026-03-30 12:31:57,884 - INFO - Retrieving top 3 contexts for query: 'what is blue whale?'
+2026-03-30 12:33:03,127 - INFO - Retrieving top 3 contexts for query: 'what is Cheetah?'
+2026-03-30 12:33:56,227 - INFO - Retrieving top 3 contexts for query: 'What is birds?'
+2026-03-30 12:34:31,245 - INFO - Retrieving top 3 contexts for query: 'what is car?'
+2026-03-30 12:36:41,452 - INFO - Loading models into memory...
+2026-03-30 12:36:59,068 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-30 12:36:59,076 - INFO - Loading existing vector store...
+2026-03-30 12:36:59,104 - INFO - FAISS index built and ready.
+2026-03-30 12:36:59,115 - INFO - System initialized. Using device: cpu
+2026-03-30 12:37:01,914 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 12:37:13,291 - INFO - User query received: what is birds?
+2026-03-30 12:37:13,291 - INFO - Retrieving top 3 contexts for query: 'what is birds?'
+2026-03-30 12:37:58,021 - INFO - User query received: what is mammals?
+2026-03-30 12:37:58,024 - INFO - Retrieving top 3 contexts for query: 'what is mammals?'
+2026-03-30 12:38:30,387 - INFO - User query received: what is blue whate?
+2026-03-30 12:38:30,388 - INFO - Retrieving top 3 contexts for query: 'what is blue whate?'
+2026-03-30 13:02:05,826 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 13:05:02,502 - INFO - Loading models into memory...
+2026-03-30 13:05:20,021 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-30 13:05:20,027 - INFO - Loading existing vector store...
+2026-03-30 13:05:20,058 - INFO - FAISS index built and ready.
+2026-03-30 13:05:20,091 - INFO - System initialized. Using device: cpu
+2026-03-30 13:05:23,235 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 13:05:53,163 - INFO - Retrieving top 3 contexts for query: 'what is mammals?'
+2026-03-30 13:05:53,630 - ERROR - Generation error: list index out of range
+2026-03-30 13:16:41,827 - INFO - Loading models into memory...
+2026-03-30 13:17:00,959 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-30 13:17:00,983 - INFO - Loading existing vector store...
+2026-03-30 13:17:01,019 - INFO - FAISS index built and ready.
+2026-03-30 13:17:01,055 - INFO - System initialized. Using device: cpu
+2026-03-30 13:17:04,950 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 13:17:46,031 - ERROR - Generation error: list index out of range
+2026-03-30 13:17:56,996 - ERROR - Generation error: list index out of range
+2026-03-30 13:24:16,456 - INFO - Loading models into memory...
+2026-03-30 13:24:33,277 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-30 13:24:34,331 - INFO - Loading existing vector store...
+2026-03-30 13:24:34,353 - INFO - FAISS index built and ready.
+2026-03-30 13:24:34,376 - INFO - System initialized. Using device: cpu
+2026-03-30 13:24:38,836 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 13:25:04,209 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-30 13:25:04,313 - INFO - Loading existing vector store...
+2026-03-30 13:25:04,315 - INFO - FAISS index built and ready.
+2026-03-30 13:25:18,750 - INFO - User query received: what is loan agreement?
+2026-03-30 13:27:37,642 - INFO - Loading models into memory...
+2026-03-30 13:27:53,159 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-30 13:27:53,168 - INFO - Loading existing vector store...
+2026-03-30 13:27:53,193 - INFO - FAISS index built and ready.
+2026-03-30 13:27:53,219 - INFO - System initialized. Using device: cpu
+2026-03-30 13:27:56,024 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 13:28:08,187 - ERROR - Generation error: list index out of range
+2026-03-30 13:34:08,280 - INFO - Loading models into memory...
+2026-03-30 13:34:24,309 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-30 13:34:24,317 - INFO - Loading existing vector store...
+2026-03-30 13:34:24,342 - INFO - FAISS index built and ready.
+2026-03-30 13:34:24,401 - INFO - System initialized. Using device: cpu
+2026-03-30 13:34:27,510 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 13:34:40,006 - INFO - Retrieving top 3 contexts for query: 'what is mammals?'
+2026-03-30 13:35:55,508 - INFO - Retrieving top 3 contexts for query: 'what is birds?'
+2026-03-30 13:36:03,754 - INFO - Retrieving top 3 contexts for query: 'what is fish?'
+2026-03-30 13:37:35,163 - INFO - Retrieving top 3 contexts for query: 'what is Avardvark?'
+2026-03-30 13:38:20,102 - INFO - Retrieving top 3 contexts for query: 'what is Octopus'
+2026-03-30 13:38:42,696 - INFO - Retrieving top 3 contexts for query: 'fish'
+2026-03-30 13:38:52,346 - INFO - Retrieving top 3 contexts for query: 'bird'
+2026-03-30 13:39:00,180 - INFO - Preparing knowledge base from: ./content/knowledge_base/
+2026-03-30 13:39:00,977 - ERROR - Failed to load ~$ammals.docx: File is not a zip file
+2026-03-30 13:39:00,983 - INFO - Loading existing vector store...
+2026-03-30 13:39:01,009 - INFO - FAISS index built and ready.
+2026-03-30 13:39:16,300 - INFO - Retrieving top 3 contexts for query: 'loan agreement'
+2026-03-30 14:07:50,006 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 14:09:27,956 - INFO - Initializing models on cpu...
+2026-03-30 14:09:30,017 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 14:14:56,088 - INFO - Initializing models on cpu...
+2026-03-30 14:14:56,091 - INFO - Loading models into memory...
+2026-03-30 14:15:13,102 - INFO - Loading existing vector store...
+2026-03-30 14:15:14,043 - INFO - System fully initialized.
+2026-03-30 14:15:16,634 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 14:15:29,685 - ERROR - Generation error: 'RAGEngine' object has no attribute 'generate_answer'
+2026-03-30 14:33:22,884 - INFO - Initializing models on cpu...
+2026-03-30 14:33:22,888 - INFO - Loading models into memory...
+2026-03-30 14:33:38,901 - INFO - Loading existing vector store...
+2026-03-30 14:33:38,949 - INFO - System fully initialized.
+2026-03-30 14:33:41,691 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 14:33:59,315 - INFO - Retrieving top 3 contexts for query: 'what is loan agreement'
+2026-03-30 14:34:40,684 - INFO - Retrieving top 3 contexts for query: 'what is lease agreement'
+2026-03-30 14:34:53,056 - INFO - Retrieving top 3 contexts for query: 'what is birds'
+2026-03-30 14:35:17,085 - INFO - Retrieving top 3 contexts for query: 'what is mammal'
+2026-03-30 14:35:28,487 - INFO - Retrieving top 3 contexts for query: 'what is fish'
+2026-03-30 15:49:08,885 - INFO - Initializing models on cpu...
+2026-03-30 15:49:08,888 - INFO - Loading models into memory...
+2026-03-30 15:49:30,393 - INFO - Loading existing vector store...
+2026-03-30 15:49:30,467 - INFO - System fully initialized.
+2026-03-30 15:49:39,507 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 15:51:32,513 - INFO - Initializing models on cpu...
+2026-03-30 15:51:32,515 - INFO - Loading models into memory...
+2026-03-30 15:51:51,076 - INFO - Loading existing vector store...
+2026-03-30 15:51:51,153 - INFO - System fully initialized.
+2026-03-30 15:51:57,920 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-30 15:56:03,063 - INFO - Retrieving top 3 contexts for query: 'what is mammals?'
+2026-03-30 15:57:22,973 - INFO - Retrieving top 3 contexts for query: 'what is loan agreement'
+2026-03-30 15:59:23,747 - INFO - Retrieving top 3 contexts for query: 'what is blue whale?'
+2026-03-30 16:00:09,949 - INFO - Retrieving top 3 contexts for query: 'what is fish?'
+2026-03-30 16:00:28,579 - INFO - Retrieving top 3 contexts for query: 'what is mammals?'
+2026-03-30 16:00:48,997 - INFO - Retrieving top 3 contexts for query: 'what is loan agreement?'
+2026-03-30 16:01:03,735 - INFO - Processed file1.txt: Created 1 chunks.
+2026-03-30 16:01:03,744 - INFO - Processed file10.txt: Created 1 chunks.
+2026-03-30 16:01:03,751 - INFO - Processed file2.txt: Created 1 chunks.
+2026-03-30 16:01:03,759 - INFO - Processed file3.txt: Created 1 chunks.
+2026-03-30 16:01:03,765 - INFO - Processed file4.txt: Created 1 chunks.
+2026-03-30 16:01:03,770 - INFO - Processed file5.txt: Created 1 chunks.
+2026-03-30 16:01:03,779 - INFO - Processed file6.txt: Created 1 chunks.
+2026-03-30 16:01:03,786 - INFO - Processed file7.txt: Created 1 chunks.
+2026-03-30 16:01:03,794 - INFO - Processed file8.txt: Created 1 chunks.
+2026-03-30 16:01:03,800 - INFO - Processed file9.txt: Created 1 chunks.
+2026-03-30 16:01:04,290 - INFO - Processed Mammals.docx: Created 5 chunks.
+2026-03-30 16:01:06,163 - INFO - Processed Rivers.pdf: Created 3 chunks.
+2026-03-30 16:01:06,170 - INFO - Loading existing vector store...
+2026-03-30 16:01:16,746 - INFO - Retrieving top 3 contexts for query: 'what is fish?'

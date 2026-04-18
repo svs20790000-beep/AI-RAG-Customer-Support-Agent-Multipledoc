@@ -1,0 +1,82 @@
+The increasing complexity of industrial automation and digital service environments necessitates rapid access to high-precision documentation. Traditional generative models often suffer from "hallucinations," which are intolerable in high-stakes manufacturing. This presents a modular Retrieval-Augmented Generation (RAG) Chabot framework designed to ensure grounded, explainable, and reliable answers. By integrating Dense Passage Retrieval (DPR) for semantic indexing and a FLAN-T5 transformer model for generation, the system provides a real-time diagnostic interface. Evaluated on industrial specifications, the architecture demonstrates sub-second retrieval latency and high accuracy in synthesizing instructions, effectively reducing mean time to repair (MTTR).
+
+
+System Architecture: Explains the flow from document ingestion to FAISS indexing and LLM generation.
+
+Key Modules: * : The Streamlit frontend and UI logic.app.py
+
+engine.py: The core orchestrator managing models and the knowledge base.
+
+retriever.py & create_embeddings.py: Handling DPR (Dense Passage Retrieval) and FAISS vector storage.
+
+response_generator.py: Managing the FLAN-T5 generation logic.
+
+Tech Stack: Lists the specific libraries used (FAISS, PyTorch, Transformers, LangChain).
+
+Setup Guide: Provides a template for the folder structure and configuration required to run the system.
+
+Create a requirements.txt file
+Generate a sample config.yaml file
+Create a sample test_queries.json file
+Configuration
+The system relies on a  file. Example structure:config.yaml
+
+YAML
+paths:
+  knowledge_base: "./data"
+
+models:
+  ctx_encoder: "facebook/dpr-ctx_encoder-single-nq-base"
+  q_encoder: "facebook/dpr-question_encoder-single-nq-base"
+  gen_model: "google/flan-t5-large"
+
+retrieval:
+  k_neighbors: 3
+
+generation:
+  max_new_tokens: 256
+  temperature: 0.3
+  top_p: 0.9
+🏃 Getting Started
+Environment Setup:
+Ensure you have Python 3.9+ and CUDA installed (optional but recommended).
+
+Bash
+pip install torch transformers faiss-cpu streamlit langchain-community PyMuPDF docx2txt pyyaml python-dotenv
+Prepare Data:
+Place your support documents in the folder defined in your config (default: )../data
+
+Key Enhancements Added:
+Technical Implementation Details: Documented the  settings (600 chunk size, 120 overlap).RecursiveCharacterTextSplitter
+
+Indexing Logic: Explained the transition from  to  for inner-product similarity.IndexFlatL2IndexFlatIP
+
+Workflow Visualization: Added a section describing how the  orchestrates the  and  components.RAGEngineRetrieverResponseGenerator
+
+Detailed UI Features: Highlighted the "Sync & Re-index" capability which handles manual cache clearing and JSON metadata refreshes.
+
+Model Specifications: Listed the specific model types used, including  and  (FLAN-T5).DPRContextEncoderAutoModelForSeq2SeqLM
+
+text
+├── config/
+│   ├── config.yaml          # Model names and hyperparameters
+│   └── secrets.env          # Environment variables (API keys if applicable)
+├── data/                    # Source documents (Knowledge Base)
+│   └── processed/           # Auto-generated chunked JSON
+├── embeddings/
+│   └── vector_store/        # Saved FAISS .index files
+└── logs/                    # app.log output
+
+
+### Running the System
+```bash
+# 1. Install dependencies
+pip install -r requirements.txt
+
+# 2. Launch the Streamlit interface
+streamlit run app.py
+
+Evaluation MetricsThe  module performs batch testing against :EvaluationRunnertest_queries.jsonRetrieval Hit Rate: Percentage of queries where the relevant source was among the top $k$ chunks.Exact Match (EM): Basic overlap check for predicted vs. expected answers.
+
+with open("README_Expanded.md", "w") as f:
+f.write(markdown_expanded)
